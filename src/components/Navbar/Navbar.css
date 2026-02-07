@@ -1,0 +1,137 @@
+/* ===== ROOT NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  width: 100%;
+  padding: 20px 4%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 14px;
+  color: #e5e5e5;
+  background-image: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.7) 10%,
+    transparent
+  );
+}
+
+/* OPTIONAL SCROLL DARK MODE */
+.nav-dark {
+  background-color: #141414;
+}
+
+/* ===== LEFT SIDE ===== */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar-left img {
+  width: 90px;
+  cursor: pointer;
+}
+
+.navbar-left ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar-left ul li {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.navbar-left ul li:hover {
+  color: #b3b3b3;
+}
+
+/* ===== RIGHT SIDE ===== */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ICONS */
+.icons {
+  width: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.icons:hover {
+  transform: scale(1.1);
+}
+
+/* PROFILE */
+.profile {
+  width: 35px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* PROFILE WRAPPER */
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.navbar.dropdown {
+  position: absolute;
+  top: 100%;
+  width: max-content;
+  background-color: #191919;
+  padding: 18px 22px;
+  border-radius: 2px;
+  text-decoration: underline;
+  z-index: 1;
+  -webkit-border-radius: 2px;
+  -moz-border-radius: 2px;
+  -ms-border-radius: 2px;
+  -o-border-radius: 2px;
+  display: none;
+}
+
+.navbar.dropdown p {
+  font-size: 13px;
+  cursor: pointer;
+}
+.navbar-profile :hover .dropdown {
+  display: block;
+}
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .navbar-left ul {
+    display: none;
+  }
+
+  .navbar-left img {
+    width: 75px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar-right {
+    gap: 12px;
+  }
+
+  .icons {
+    width: 18px;
+  }
+
+  .profile {
+    width: 30px;
+  }
+}
